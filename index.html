@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Bahuguna Portfolio</title>
+<meta name="description" content="Aditya Bahuguna, Robotics M.S. at the University of Michigan. Perception, state estimation and robot hardware.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a portfolio read by recruiters and engineers in under a minute
+   IDEA a Swiss timetable / engineering sheet: strict left edge, hanging dates and big numerals
+   PICTURE the work itself: tracking video, flight video and CAD, large in the first screen
+   COLOUR white ground, black ink, signal red for numbers and links, one grey; night #0e0e0e
+   TYPE Archivo wide 800 for display, Archivo for text
+   LAYOUT name across the top, media strip beneath; projects as full-width rows; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f1f1f1);--mut:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#dcdcdc,#2c2c2c);--red:light-dark(#d80027,#ff4d63);--tint:light-dark(#f4f4f4,#171717)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:clamp(22px,2.4vw,28px)}
+p{margin:0 0 .8em;max-width:68ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;min-height:56px}
+.nav b{font-stretch:112%;font-weight:800;margin-right:auto}
+.nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+.nav a:hover{color:var(--red)}
+@media(max-width:600px){.nav b{display:none}.nav .wrap{gap:4px 18px;justify-content:space-between}}
+</style>
+<nav class="nav"><div class="wrap">
+  <b>Aditya Bahuguna</b>
+  <a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{padding-block:clamp(28px,5vw,64px) 0;border-top:6px solid var(--ink)}
+.hero h1{font-size:clamp(44px,8.2vw,104px);font-stretch:118%}
+.hero .row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-top:18px}
+.lede{font-size:clamp(18px,1.6vw,21px);margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--red);color:var(--red)}.btn.main:hover{background:var(--red);color:#fff}
+.strip{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px;margin-top:clamp(24px,4vw,44px)}
+.strip figure{margin:0;position:relative;background:#000;aspect-ratio:16/10;overflow:hidden}
+.strip figure:first-child{grid-row:span 2;aspect-ratio:auto}
+.strip video,.strip img{width:100%;height:100%;object-fit:cover}
+.strip figcaption{position:absolute;left:0;bottom:0;background:var(--bg);color:var(--ink);font-size:13.5px;font-weight:600;padding:5px 10px}
+@media(max-width:820px){.hero .row{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip figure:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}}
+</style>
+<header class="hero"><div class="wrap">
+  <h1>Aditya Bahuguna</h1>
+  <div class="row">
+    <p class="lede">Robotics M.S. student at the University of Michigan. I build robots end to end: the CAD and electronics, the control loops, and the computer vision that tells them what is going on. Looking for Summer 2027 internships in perception, robotics software and robot hardware.</p>
+    <div class="links">
+      <a class="btn main" href="Aditya-Bahuguna-Resume.pdf">Resume (PDF)</a>
+      <a class="btn" href="https://github.com/AdityaBahuguna15">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/adityabahuguna15/">LinkedIn</a>
+    </div>
+  </div>
+  <div class="strip">
+    <figure><video src="media/badminton-VAvsLZZ.mp4" poster="media/badminton-poster.jpg" autoplay muted loop playsinline aria-label="Player and shuttle tracking on broadcast badminton footage"></video><figcaption>Badminton player and shuttle tracking</figcaption></figure>
+    <figure><video src="media/drone-flight.mp4" poster="media/drone-poster.jpg" autoplay muted loop playsinline aria-label="Quadcopter test flight"></video><figcaption>Quadcopter test flight</figcaption></figure>
+    <figure><img src="media/drone-cad.jpg" alt="SolidWorks model of the quadcopter frame"><figcaption>Quadcopter frame CAD</figcaption></figure>
+  </div>
+</div></header>
+
+<style>
+.sec{padding-block:clamp(40px,6vw,88px);border-top:1px solid var(--line)}
+.sec>.wrap>h2{margin-bottom:clamp(20px,3vw,36px)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px clamp(24px,4vw,56px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj .when{color:var(--mut);font-size:14.5px;margin:6px 0 14px}
+.proj ul{margin:0 0 14px;padding-left:1.1em;max-width:68ch}
+.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;padding:0;list-style:none}
+.tags li{font-size:13.5px;padding:3px 9px;background:var(--tint);margin:0}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px;margin:4px 0 18px;padding:14px 0;border-block:1px solid var(--line)}
+@media(max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nums b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(26px,2.6vw,34px);line-height:1;color:var(--red);white-space:nowrap}
+.nums span{font-size:14px;color:var(--mut);line-height:1.35;display:block;margin-top:6px}
+.media{display:grid;gap:10px;align-content:start}
+.media.two{grid-template-columns:1fr 1fr}
+.media figure{margin:0}
+.media video,.media img{width:100%;background:#000}
+.media figcaption{font-size:13.5px;color:var(--mut);margin-top:5px}
+.note{font-size:14px;color:var(--mut)}
+@media(max-width:820px){.proj{grid-template-columns:1fr}.proj .media{order:-1}}
+</style>
+<section class="sec" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+
+  <article class="proj">
+    <div>
+      <h3>Badminton player and shuttle tracking</h3>
+      <div class="when">Personal project, 2026 · <a href="https://github.com/AdityaBahuguna15/Badminton-Tracking-Training">Code on GitHub</a></div>
+      <ul class="tags"><li>Python</li><li>PyTorch</li><li>YOLO11</li><li>OpenCV</li><li>ByteTrack / BoT-SORT</li></ul>
+      <p>A computer vision pipeline that follows the players, the shuttle and the court lines in broadcast match footage. The hard part is the shuttle: it is only a few pixels wide and blurs at full speed.</p>
+      <div class="nums">
+        <div><b>65%</b><span>of shuttles found in 2,645 unseen test frames</span></div>
+        <div><b>73%</b><span>of shuttle detections correct</span></div>
+        <div><b>~120</b><span>frames per second, detector on a T4 GPU</span></div>
+        <div><b>18</b><span>court keypoints located per frame</span></div>
+      </div>
+      <ul>
+        <li>Built separate player, shuttle and court modules that feed each other: court geometry filters spectators and officials out of the player detections.</li>
+        <li>Trained a YOLO11s detector on ~26k broadcast frames and an 18-keypoint YOLO11s-pose court model, on a local RTX 3060.</li>
+        <li>Tracks player identities with ByteTrack/BoT-SORT and fills short gaps in the shuttle's path by interpolation.</li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure><video src="media/badminton-MOMvsGIN.mp4" autoplay muted loop playsinline aria-label="Tracking output on a 2018 BWF final"></video><figcaption>Tracking output on broadcast footage (BWF 2018 final)</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Slip detection for a robotic hand</h3>
+      <div class="when">Research assistant, CRESS, York University · Feb–Jun 2026</div>
+      <ul class="tags"><li>OpenCV</li><li>ArUco / ChArUco</li><li>Python</li><li>ROS</li><li>SolidWorks</li></ul>
+      <p>The lab is teaching a 19-degree-of-freedom anthropomorphic hand to sense when a grasped object starts to slip. My part was the vision side and the data the model learns from.</p>
+      <div class="nums">
+        <div><b>19</b><span>degrees of freedom in the hand</span></div>
+        <div><b>7,000+</b><span>labelled samples prepared for training</span></div>
+      </div>
+      <ul>
+        <li>Built the first OpenCV/ArUco pipeline that detects when the hand has engaged an object, and designed 3D-printed marker mounts for the hand and the calibration rigs.</li>
+        <li>Wrote the preprocessing that turns raw force and marker data into labels: smoothing, force changes, slip truncation and relabelling by how far the object dropped.</li>
+        <li>Calibrated the cameras with a ChArUco board and fixed threading and timing issues in the grasp code.</li>
+      </ul>
+      <p class="note">The learned slip classifier itself was built by other members of the team.</p>
+    </div>
+    <div class="media">
+      <figure>
+        <svg viewBox="0 0 520 300" role="img" aria-label="Data flow: force sensors and camera with ArUco markers feed preprocessing, which produces labelled samples for the slip classifier">
+          <g font-family="Archivo, sans-serif" font-size="15" fill="currentColor">
+            <rect x="10" y="30" width="170" height="64" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <text x="95" y="58" text-anchor="middle" font-weight="700">Force sensors</text><text x="95" y="79" text-anchor="middle" opacity=".7">on the fingers</text>
+            <rect x="10" y="150" width="170" height="64" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <text x="95" y="178" text-anchor="middle" font-weight="700">Camera + ArUco</text><text x="95" y="199" text-anchor="middle" opacity=".7">object and hand pose</text>
+            <rect x="250" y="88" width="120" height="70" fill="var(--red)"/>
+            <text x="310" y="118" text-anchor="middle" font-weight="700" fill="#fff">Preprocess</text><text x="310" y="139" text-anchor="middle" fill="#fff">and label</text>
+            <rect x="420" y="88" width="90" height="70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <text x="465" y="118" text-anchor="middle" font-weight="700">Slip</text><text x="465" y="139" text-anchor="middle">model</text>
+            <path d="M180 62 H215 V108 H244 M180 182 H215 V138 H244 M370 123 H414" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M244 103 l6 5 -6 5 M244 133 l6 5 -6 5 M414 118 l6 5 -6 5" fill="currentColor"/>
+            <text x="250" y="190" font-size="14" opacity=".75">7,000+ labelled samples</text>
+            <text x="10" y="270" font-size="13.5" opacity=".65">Solid boxes: my work. Dashed: built by the team.</text>
+          </g>
+        </svg>
+        <figcaption>Where my work sits in the slip detection pipeline</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Dual-arm camera and robot calibration</h3>
+      <div class="when">Research assistant, CRESS, York University · 2026</div>
+      <ul class="tags"><li>Hand-eye calibration</li><li>DH kinematics</li><li>NumPy</li><li>Matplotlib</li></ul>
+      <p>Two FANUC industrial arms handle a mock satellite for docking experiments, watched by a camera. For the vision to be useful, every frame (camera, both arms, the satellite) has to agree on where things are.</p>
+      <ul>
+        <li>Validated the camera-to-robot calibration using DH kinematic models and checks that the transforms between the two arms are consistent.</li>
+        <li>Built a 3D simulation in NumPy and Matplotlib to check frame alignment, and implemented checkerboard and hand-eye calibration.</li>
+        <li>Visibly corrected centimetre-scale position and rotation errors when the satellite's features were projected into the camera image.</li>
+      </ul>
+    </div>
+    <div class="media">
+      <figure>
+        <svg viewBox="0 0 520 300" role="img" aria-label="Frames to align: camera, arm A base, arm B base and satellite, linked by transforms">
+          <g font-family="Archivo, sans-serif" font-size="15" fill="currentColor" stroke-width="1.5">
+            <g stroke="currentColor" fill="none"><path d="M120 70 L260 230 L400 70 M120 70 L400 70" stroke-dasharray="6 5" opacity=".55"/><path d="M260 230 L260 120"/></g>
+            <circle cx="120" cy="70" r="9" fill="var(--red)"/><text x="120" y="42" text-anchor="middle" font-weight="700">Arm A base</text>
+            <circle cx="400" cy="70" r="9" fill="var(--red)"/><text x="400" y="42" text-anchor="middle" font-weight="700">Arm B base</text>
+            <circle cx="260" cy="230" r="9" fill="currentColor"/><text x="260" y="262" text-anchor="middle" font-weight="700">Camera</text>
+            <rect x="238" y="98" width="44" height="30" fill="var(--bg)" stroke="currentColor"/><text x="300" y="118" font-weight="700">Satellite</text>
+            <text x="10" y="292" font-size="13.5" opacity=".65">Every loop of transforms must close: A to camera to B must match A to B.</text>
+          </g>
+        </svg>
+        <figcaption>The frames that have to agree</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Socially assistive tutor robot</h3>
+      <div class="when">Hardware lead, team of 9, Qin's Robotics Lab, York University · Aug 2024–Oct 2025</div>
+      <ul class="tags"><li>SolidWorks</li><li>DFM for 3D printing</li><li>Power electronics</li><li>User studies</li></ul>
+      <p>A low-cost socially assistive robot built to act as a tutor. I owned the mechanical design and the electrical power side, and led the hardware sub-team.</p>
+      <ul>
+        <li>Designed the full SolidWorks assembly for fast, repeated 3D-printed prototyping.</li>
+        <li>Managed the bill of materials and designed and tested the power-distribution circuitry.</li>
+        <li>Mentored junior members on integrating the mechanical and electronic parts, and ran user studies with 30+ participants.</li>
+      </ul>
+    </div>
+    <div class="media">
+      <div class="nums" style="border-top:0;margin-top:0">
+        <div><b>9</b><span>people on the team I led on hardware</span></div>
+        <div><b>30+</b><span>participants in user studies</span></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Quadcopter with a custom flight controller</h3>
+      <div class="when">Personal project · <a href="https://github.com/AdityaBahuguna15/Quadcopter">Code on GitHub</a></div>
+      <ul class="tags"><li>C++</li><li>Teensy 4.0</li><li>PID control</li><li>Kalman filtering</li><li>SolidWorks</li></ul>
+      <p>A quadcopter I designed, wired and programmed, with its own flight controller instead of an off-the-shelf one. The firmware follows the Carbon Aeronautics framework; the frame, the build and the tuning are mine.</p>
+      <div class="nums">
+        <div><b>250 Hz</b><span>control loop</span></div>
+        <div><b>3</b><span>flight modes: rate, self-levelling, altitude hold</span></div>
+        <div><b>&lt;800 g</b><span>all-up weight</span></div>
+        <div><b>~10 min</b><span>flight time</span></div>
+      </div>
+      <ul>
+        <li>Cascaded PID: an outer angle loop feeds an inner rate loop, which lets the drone level itself.</li>
+        <li>1D and 2D Kalman filters fuse gyro, accelerometer and barometer data for attitude, altitude and vertical speed.</li>
+        <li>Battery-voltage checks before arming and compensation for voltage sag in flight.</li>
+      </ul>
+    </div>
+    <div class="media two">
+      <figure style="grid-column:1/-1"><img src="media/drone-assembled.jpg" alt="Assembled quadcopter with Teensy flight controller"><figcaption>Assembled frame and electronics</figcaption></figure>
+      <figure><img src="media/drone-circuit.jpg" alt="Flight controller circuit diagram"><figcaption>Flight controller circuit</figcaption></figure>
+      <figure><video src="media/drone-flight.mp4" autoplay muted loop playsinline aria-label="Rate-mode disturbance test flight"></video><figcaption>Rate-mode disturbance test</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Kalman filter library, 1D to 3D</h3>
+      <div class="when">Personal project · <a href="https://github.com/AdityaBahuguna15/Kalman-Filter">Code on GitHub</a></div>
+      <ul class="tags"><li>Python</li><li>NumPy</li><li>State estimation</li></ul>
+      <p>A linear Kalman filter that scales its matrices to 1, 2 or 3 dimensions without changing the core code, with a generator of test paths (circles, spirals, figure-8s) and a switch between a robot that knows its own control inputs and a radar that only watches.</p>
+      <p>The tuning comparison shows the classic trade-off: trust the sensor too little and the estimate lags; trust it too much and the estimate jitters.</p>
+    </div>
+    <div class="media two">
+      <figure><img src="media/kalman-3d.jpg" alt="3D figure-8 trajectory tracked by the filter"><figcaption>3D figure-8 tracking</figcaption></figure>
+      <figure><img src="media/kalman-tuning.jpg" alt="Comparison of smooth but laggy and fast but noisy filter tuning"><figcaption>Tuning: laggy vs noisy</figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px}
+.card{padding:20px 0;border-top:1px solid var(--line)}
+.card h3{font-size:20px;margin-bottom:6px}
+.card .k{font-stretch:112%;font-weight:800;color:var(--red);font-size:22px;white-space:nowrap}
+.card p{font-size:15.5px;margin:6px 0 0}
+</style>
+<section class="sec" id="more"><div class="wrap">
+  <h2>More projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Search and rescue mobile robot</h3><span class="k">~1.1 h runtime</span><p>Capstone. A compact two-wheeled teleoperated robot for first responders, with a passive balancing tail and hot-swappable batteries. FEA chose aluminium 6061 for the chassis (factor of safety 1.96). Built for about $230.</p></div>
+    <div class="card"><h3>Two-stage rocket parts</h3><span class="k">0–35° launch rail</span><p>Arbalest Rocketry. Designed a portable, adjustable launch rail, redesigned the nose cone and avionics bay, and laminated composite fins. Launch Canada 2024.</p></div>
+    <div class="card"><h3>Sun-tracking floating solar panel</h3><span class="k">&lt;2° tracking error</span><p>A dual-axis gimbal on a buoyant platform for off-grid power, driven by a closed loop on light sensors in Arduino C++, with live telemetry over Wi-Fi.</p></div>
+    <div class="card"><h3>Remote-controlled dart turret</h3><span class="k">180° pan, 140° tilt</span><p>3D-printed turret controlled over Bluetooth/Wi-Fi from a Python interface, with a live camera feed. Range up to 60 feet.</p></div>
+    <div class="card"><h3>Hurricane-resistant sign</h3><span class="k">Safety factor 7.87</span><p>CFD in STAR-CCM+ fed wind loads into FEA for a sign rated to 70 m/s winds. The redesign reached a safety factor of 7.87 against a required 6 and cut peak stress by about 66%.</p></div>
+    <div class="card"><h3>Competitions</h3><span class="k">1st, YEC 2024</span><p>York Engineering Competition 1st place (2024) and 3rd place (2023); Ontario Engineering Competition; MakeUofT 2025, a phone-controlled salt spreader.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tt{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr);border-top:2px solid var(--ink)}
+.tt>div{padding:16px 0;border-bottom:1px solid var(--line)}
+.tt .d{font-stretch:112%;font-weight:800;font-size:18px;padding-right:20px;white-space:nowrap}
+.tt h3{font-size:19px;margin-bottom:2px}
+.tt .o{color:var(--mut);font-size:15px}
+.tt p{margin:6px 0 0;font-size:15.5px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 32px;margin-top:clamp(28px,4vw,48px)}
+.skills h3{font-size:18px;margin-bottom:6px}
+.skills p{font-size:15.5px;margin:0}
+@media(max-width:560px){.tt{grid-template-columns:1fr}.tt .d{border-bottom:0;padding-bottom:0}}
+</style>
+<section class="sec" id="experience"><div class="wrap">
+  <h2>Experience and education</h2>
+  <div class="tt">
+    <div class="d">2026–2027</div><div><h3>University of Michigan, Ann Arbor</h3><div class="o">M.S. Robotics, expected Dec 2027</div><p>Coursework: Self-Driving Cars: Perception and Control (ROB 535), Mathematics for Robotics (ROB 501), Programming for Robotics (ROB 502).</p></div>
+    <div class="d">Feb–Jun 2026</div><div><h3>Research Assistant, Robotic Manipulation and Sensing</h3><div class="o">CRESS, York University, Toronto</div><p>Slip detection on an anthropomorphic hand; dual-arm camera and robot calibration.</p></div>
+    <div class="d">2024–2025</div><div><h3>Research Assistant, Hardware Lead</h3><div class="o">Qin's Robotics Lab, York University, Toronto</div><p>Mechanical and power design of a socially assistive tutor robot; led a team of 9 on hardware.</p></div>
+    <div class="d">2023–2024</div><div><h3>Mechanical Design Engineer</h3><div class="o">Arbalest Rocketry, York University</div><p>Launch rail, nose cone and avionics bay design; composite fabrication.</p></div>
+    <div class="d">2025</div><div><h3>York University, Lassonde School of Engineering</h3><div class="o">B.Eng. (Hons) Mechanical Engineering, Aug 2025. Final-year GPA 3.6/4.0</div></div>
+  </div>
+  <div class="skills">
+    <div><h3>Vision and machine learning</h3><p>PyTorch, Ultralytics YOLO (detection and pose), OpenCV, ArUco/ChArUco, camera and hand-eye calibration, ByteTrack/BoT-SORT, CUDA</p></div>
+    <div><h3>Software</h3><p>Python, C++, MATLAB, NumPy, Pandas, ROS, Linux, Git</p></div>
+    <div><h3>Hardware</h3><p>SolidWorks, Fusion 360, GD&amp;T, DFM, FEA and CFD (ANSYS, STAR-CCM+), 3D printing, Teensy/Arduino, power electronics</p></div>
+  </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px clamp(24px,5vw,64px)}
+.about .side{background:var(--tint);padding:22px 24px;align-self:start}
+.about .side h3{font-size:18px;margin-bottom:8px}
+.about .side ul{margin:0;padding-left:1.1em}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <p>I'm Adi, a robotics graduate student at the University of Michigan. Before Michigan I studied mechanical engineering at York University in Toronto, where I spent most of my time in robotics labs and on student design teams.</p>
+      <p>I like the work that sits between disciplines: designing a part in SolidWorks, wiring the electronics that power it, writing the control loop that moves it, and training the vision model that tells it what it is looking at. Most of my projects cover more than one of those.</p>
+      <p>Long term I want to work on humanoid robots. Right now I'm deepening my perception and C++ skills, and I'm looking for Summer 2027 internships in perception, robotics software or robot hardware.</p>
+    </div>
+    <div class="side">
+      <h3>Looking for</h3>
+      <ul><li>Summer 2027 internships</li><li>Perception and computer vision</li><li>Robotics software</li><li>Mechatronics and robot hardware</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.contact h2{font-size:clamp(32px,5vw,56px)}
+.contact p{margin:12px 0 0;opacity:.85}
+.contact a{color:var(--bg)}
+.contact .links .btn{border-color:var(--bg);color:var(--bg)}
+.contact .links .btn.main{background:var(--bg);color:var(--ink)}
+.contact .links .btn:hover{border-color:var(--red);color:var(--red)}.contact .links .btn.main:hover{background:var(--red);color:#fff}
+footer{padding-block:18px;font-size:14px;color:var(--mut)}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk.</h2>
+    <p>Email <a href="mailto:adibgn@umich.edu">adibgn@umich.edu</a>. Based in Ann Arbor, Michigan.</p>
+  </div>
+  <div class="links">
+    <a class="btn main" href="mailto:adibgn@umich.edu">Email me</a>
+    <a class="btn" href="Aditya-Bahuguna-Resume.pdf">Resume</a>
+    <a class="btn" href="https://github.com/AdityaBahuguna15">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/adityabahuguna15/">LinkedIn</a>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Aditya Bahuguna</div></footer>
+
+<script>
+{
+  const rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (rm && rm.matches) for (const v of document.querySelectorAll('video')) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+}
+</script>
+</body>
+</html>
