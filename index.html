@@ -259,6 +259,35 @@ p{margin:0 0 .8em;max-width:68ch}
   </article>
 </div></section>
 
+<section class="sec" id="course-projects"><div class="wrap">
+  <h2>Course projects</h2>
+
+  <article class="proj">
+    <div>
+      <h3>Benchmarking end-to-end self-driving planners</h3>
+      <div class="when">ROB 535 Self-Driving Cars, team of 4 · Fall 2026 · <a href="https://github.com/vaarshik6666/ST-P3-VAD-UniAD-Comparison">Code on GitHub</a></div>
+      <ul class="tags"><li>PyTorch</li><li>nuScenes</li><li>UniAD</li><li>VAD</li><li>ST-P3</li><li>Slurm (Great Lakes HPC)</li></ul>
+      <p>End-to-end planners take a car's camera images and output the path it should drive, in one network. UniAD, VAD and ST-P3 are three influential designs, but each paper scores itself with different frames, metric definitions and hardware, so their published tables can't be compared. Our team of four re-ran all three official models under one protocol: the same 4,819 nuScenes frames, the same A40 GPU, and stated metrics.</p>
+      <div class="nums">
+        <div><b>1.53 m</b><span>UniAD's path error at 3 s, the lowest of the three</span></div>
+        <div><b>~6×</b><span>faster for VAD-Tiny (8.1 vs 1.3 frames per second)</span></div>
+        <div><b>~2×</b><span>swing in error from the metric definition alone (same predictions: 1.89 vs 1.02 m)</span></div>
+        <div><b>4,819</b><span>identical nuScenes frames for every model</span></div>
+      </div>
+      <ul>
+        <li>Owned UniAD: ran its official checkpoint on U-M's Great Lakes cluster, re-scored its collisions under the shared protocol, and measured its latency.</li>
+        <li>Showed that the metric definition alone shifts a model's 3 s error by 1.7–2×, and that the VAD paper's table appears to compare averaged numbers against UniAD's single-time numbers.</li>
+        <li>On equal footing, UniAD was the most accurate at every horizon while VAD-Tiny was about six times faster; many of ST-P3's worst failures were frames where the car had stopped but it kept planning forward.</li>
+      </ul>
+      <p class="note">Written up as an IEEE-format paper. Collisions were too rare to rank the models on safety.</p>
+    </div>
+    <div class="media">
+      <figure class="lead fit"><img src="media/e2e-tradeoff.png" alt="Scatter plot of 3-second path error against frames per second: UniAD 1.53 m at 1.3 fps, VAD-Tiny 1.89 m at 8.1 fps, ST-P3 4.88 m at 1.5 fps" loading="lazy"><figcaption>Accuracy against speed on one A40 GPU, 4,819 nuScenes frames</figcaption></figure>
+      <figure class="lead fit"><img src="media/e2e-metric.png" alt="Bar chart: each model's 3-second error under the single-time definition is 1.7 to 2 times its averaged-definition error" loading="lazy"><figcaption>The same predictions scored two ways. Papers mix these definitions.</figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px}
 .card{padding:20px 0;border-top:1px solid var(--line)}
@@ -320,7 +349,7 @@ p{margin:0 0 .8em;max-width:68ch}
   <div class="courses">
     <div class="course"><div class="code">ROB 501</div><h3>Mathematics for Robotics</h3><p>Proof-based applied maths behind estimation and control: abstract linear algebra, least squares, Gaussian random vectors, Kalman filtering and optimization. It formalised the state estimation I had been doing by hand in my quadcopter and Kalman filter projects.</p></div>
     <div class="course"><div class="code">ROB 502</div><h3>Programming for Robotics</h3><p>Project-based programming for robotics engineers: data representation and memory, debugging, recursion, search algorithms, abstractions, threading and message passing.</p></div>
-    <div class="course"><div class="code">ROB 535</div><h3>Self-Driving Cars: Perception and Control</h3><p>The perception and control stack of an autonomous vehicle: deep learning, computer vision, sensor fusion, localization, trajectory optimization and vehicle dynamics. Our team project compares end-to-end driving models, written up as an IEEE-format paper.</p></div>
+    <div class="course"><div class="code">ROB 535</div><h3>Self-Driving Cars: Perception and Control</h3><p>The perception and control stack of an autonomous vehicle: deep learning, computer vision, sensor fusion, localization, trajectory optimization and vehicle dynamics. Our team project benchmarked three end-to-end driving planners under one protocol (see <a href="#course-projects">Course projects</a>), written up as an IEEE-format paper.</p></div>
   </div>
   <div class="sub">Next: Winter 2027</div>
   <div class="courses">
